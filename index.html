@@ -11,7 +11,7 @@
 <meta property="og:type" content="restaurant">
 <meta property="og:title" content="고모리691 | 포천 고모리 저수지 브런치 카페">
 <meta property="og:description" content="고모리 저수지 앞, 잔디 정원과 루프탑이 있는 브런치 카페. 블루리본서베이 12년 연속 선정.">
-<meta property="og:image" content="https://mirakyj82.github.io/gomori691/img/garden.jpg">
+<meta property="og:image" content="https://mirakyj82.github.io/gomori691/img/photo/hero-tree-night.jpg">
 <meta property="og:locale" content="ko_KR">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/favicon.png">
@@ -146,7 +146,7 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;h
 .foot-logo{width:72px;height:72px;margin-bottom:12px}
 nav a{margin-left:16px;text-decoration:none;color:var(--sub);font-size:14px}
 nav a:hover{color:var(--ink)}
-.hero{position:relative;height:78vh;min-height:460px;background:#222 url(img/garden.jpg) center/cover}
+.hero{position:relative;height:78vh;min-height:460px;background:#222 url(img/photo/hero-tree-night.jpg) center/cover}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.62))}
 .hero .wrap{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:56px;color:#fff}
 .hero h1{font-family:"Noto Serif KR",serif;font-size:clamp(30px,5vw,50px);line-height:1.3;font-weight:700}
@@ -197,6 +197,20 @@ table.info tr:last-child th,table.info tr:last-child td{border-bottom:0}
 .item p{font-size:14px;color:var(--sub);line-height:1.6;margin-top:2px}
 .item .price{font-weight:700;white-space:nowrap}
 .tag{display:inline-block;font-size:11px;color:var(--warm);border:1px solid var(--warm);border-radius:4px;padding:0 5px;margin-left:6px;vertical-align:2px}
+.xmas{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:220px;gap:10px;margin-top:8px}
+.xmas img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.xmas img:first-child{grid-row:span 2}
+.seasons{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.season{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.season img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.season div{padding:14px 16px}
+.season h3{font-family:"Noto Serif KR",serif;font-size:18px;margin-bottom:4px}
+.season p{font-size:14px;color:var(--sub);line-height:1.6}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.review{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.review p{font-size:15px;line-height:1.75}
+.review small{color:var(--sub);font-size:13px}
+@media(max-width:760px){.xmas{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.xmas img:first-child{grid-column:span 2;grid-row:span 2}.seasons{grid-template-columns:1fr 1fr}}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
 .card h3{margin-bottom:6px}
@@ -229,14 +243,16 @@ footer .links a{margin-right:14px}
       <a href="#story">이야기</a>
       <a href="#menu">메뉴</a>
       <a href="#space">공간</a>
-      <a href="#guide">이용 안내</a>
+      <a href="#christmas">트리 정원</a>
+      <a href="#guide">추천</a>
+      <a href="#reviews">후기</a>
       <a href="#visit">오시는 길</a>
       <a href="#faq">자주 묻는 질문</a>
     </nav>
   </div>
 </header>
 
-<div class="hero" role="img" aria-label="고모리691 잔디 정원과 고모리 저수지 전경">
+<div class="hero" role="img" aria-label="고모리691 데크 위 크리스마스 트리 야경과 고모리 저수지">
   <div class="wrap">
     <img class="hero-logo" src="img/logo-white.png" alt="The GOMORI 691 Coffee &amp; Brunch Restaurant 로고">
     <h1>고모리 저수지 앞,<br>정원이 있는 브런치 카페</h1>
@@ -264,6 +280,41 @@ footer .links a{margin-right:14px}
       <div class="fact"><b>주차</b><span>무료 약 90대</span></div>
       <div class="fact"><b>단체석</b><span>8~140명</span></div>
       <div class="fact"><b>블루리본서베이</b><span>12년 연속</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="christmas" class="alt">
+  <div class="wrap">
+    <p class="eyebrow">NOW</p>
+    <h2>지금, 크리스마스 트리 정원</h2>
+    <p class="lead">입구 아치부터 데크, 잔디 정원, 실내 천장까지 크리스마스 트리와 조명으로 꾸몄습니다. 해가 지면 저수지와 산을 배경으로 정원 전체에 불이 켜집니다.</p>
+    <div class="xmas">
+      <img src="img/photo/xmas-deck-day.jpg" alt="고모리691 데크의 크리스마스 트리와 고모리 저수지" loading="lazy">
+      <img src="img/photo/xmas-night-building.jpg" alt="고모리691 건물 앞 트리 야경" loading="lazy">
+      <img src="img/photo/xmas-gomori-tree.jpg" alt="GOMORI 691 글자가 걸린 트리" loading="lazy">
+      <img src="img/photo/xmas-garden-lights.jpg" alt="조명이 켜진 고모리691 잔디 정원" loading="lazy">
+      <img src="img/photo/xmas-entrance.jpg" alt="고모리691 입구의 크리스마스 아치" loading="lazy">
+    </div>
+    <div class="photo-strip" style="margin-top:10px">
+      <figure><img src="img/photo/xmas-indoor-garland.jpg" alt="고모리691 실내 천장 장식" loading="lazy"></figure>
+      <figure><img src="img/photo/xmas-bear.jpg" alt="트리 옆 곰 인형 포토존" loading="lazy"></figure>
+      <figure><img src="img/garden-tree.jpg" alt="잔디 정원의 빨간 트리" loading="lazy"></figure>
+      <figure><img src="img/interior.jpg" alt="실내 계단 옆 트리" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="seasons">
+  <div class="wrap">
+    <p class="eyebrow">FOUR SEASONS</p>
+    <h2>고모리691의 4계절</h2>
+    <p class="lead">저수지와 잔디 정원이 계절마다 다른 얼굴을 보여 줍니다.</p>
+    <div class="seasons">
+      <div class="season"><img src="img/photo/season-spring.jpg" alt="고모리691 봄 장미 정원" loading="lazy"><div><h3>봄</h3><p>정원 울타리를 따라 장미가 피고, 저수지 너머 산이 초록으로 물듭니다.</p></div></div>
+      <div class="season"><img src="img/photo/season-summer.jpg" alt="고모리691 여름 잔디 정원과 파라솔" loading="lazy"><div><h3>여름</h3><p>잔디 정원에 파라솔이 펼쳐지고, 그늘 아래 야외 테이블에서 쉬어 갈 수 있습니다.</p></div></div>
+      <div class="season"><img src="img/photo/season-autumn.jpg" alt="고모리691 가을 정원과 저수지" loading="lazy"><div><h3>가을</h3><p>선선한 바람이 부는 날에는 야외 테이블과 잔디 정원에서 시간을 보내기 좋습니다. 광릉수목원과도 가깝습니다.</p></div></div>
+      <div class="season"><img src="img/photo/season-winter.jpg" alt="고모리691 겨울 눈 덮인 정원" loading="lazy"><div><h3>겨울</h3><p>눈 덮인 정원과 크리스마스 트리 조명이 함께합니다. 따뜻한 실내 창가에서 설경을 보실 수 있습니다.</p></div></div>
     </div>
   </div>
 </section>
@@ -296,6 +347,12 @@ footer .links a{margin-right:14px}
       <figure><img src="img/menu/special-brunch.jpg" alt="고모리691 스페셜 브런치" loading="lazy"><figcaption>스페셜 브런치</figcaption></figure>
       <figure><img src="img/menu/hanwoo-tenderloin.jpg" alt="고모리691 한우안심스테이크" loading="lazy"><figcaption>한우안심스테이크</figcaption></figure>
       <figure><img src="img/menu/arugula-pizza.jpg" alt="고모리691 루꼴라 가든 피자" loading="lazy"><figcaption>루꼴라 가든 피자</figcaption></figure>
+    </div>
+    <div class="photo-strip">
+      <figure><img src="img/photo/cafe-latte-logo.jpg" alt="고모리691 로고 라떼아트" loading="lazy"><figcaption>커피</figcaption></figure>
+      <figure><img src="img/photo/cafe-bakery.jpg" alt="고모리691 매일 굽는 빵" loading="lazy"><figcaption>매일 굽는 베이커리</figcaption></figure>
+      <figure><img src="img/photo/cafe-bakery-case.jpg" alt="고모리691 베이커리 진열대" loading="lazy"><figcaption>베이커리 진열대</figcaption></figure>
+      <figure><img src="img/photo/cafe-latte.jpg" alt="고모리691 카페라떼" loading="lazy"><figcaption>라떼</figcaption></figure>
     </div>
 
     <div class="menu-cat">
@@ -412,19 +469,15 @@ footer .links a{margin-right:14px}
           <li>단체석 8~140명, 평일 대관 상담 가능(주말 대관 불가)</li>
         </ul>
       </div>
-      <img src="img/interior.jpg" alt="고모리691 1층 실내 홀" loading="lazy">
+      <img src="img/photo/space-hall.jpg" alt="고모리691 1층 실내 홀" loading="lazy">
     </div>
     <div class="gallery">
-      <img src="img/rooftop.jpg" alt="고모리691 테라스" loading="lazy">
-      <img src="img/garden.jpg" alt="고모리691 잔디 정원" loading="lazy">
-      <img src="img/garden-tree.jpg" alt="고모리691 정원의 크리스마스 트리" loading="lazy">
-      <img src="img/night.jpg" alt="고모리691 야간 트리 조명" loading="lazy">
+      <img src="img/photo/space-hall-above.jpg" alt="2층에서 내려다본 고모리691 홀" loading="lazy">
+      <img src="img/photo/space-chandelier.jpg" alt="고모리691 샹들리에와 높은 층고" loading="lazy">
+      <img src="img/photo/space-sofa.jpg" alt="고모리691 소파 좌석" loading="lazy">
+      <img src="img/photo/space-terrace.jpg" alt="고모리691 테라스 좌석" loading="lazy">
+      <img src="img/photo/space-deck.jpg" alt="차양 아래 고모리691 데크 좌석" loading="lazy">
       <img src="img/entrance.jpg" alt="고모리691 매장 입구" loading="lazy">
-      <img src="img/interior.jpg" alt="고모리691 실내 계단과 트리" loading="lazy">
-    </div>
-    <div class="menu-cat">
-      <h3>겨울에는 크리스마스 트리 정원</h3>
-      <p class="note" style="margin-top:10px">겨울에는 입구와 정원, 테라스를 크리스마스 트리와 조명으로 꾸밉니다.</p>
     </div>
   </div>
 </section>
@@ -432,8 +485,8 @@ footer .links a{margin-right:14px}
 <section id="guide">
   <div class="wrap">
     <p class="eyebrow">GUIDE</p>
-    <h2>이런 분께 맞습니다</h2>
-    <p class="lead">방문하시는 분에 따라 미리 알아 두시면 좋은 내용입니다.</p>
+    <h2>이렇게 추천드려요</h2>
+    <p class="lead">함께 오시는 분에 따라 즐기는 방법이 조금씩 다릅니다.</p>
     <div class="cards">
       <div class="card"><h3>아이와 함께</h3><p>잔디 정원과 야외 테라스에서 아이들이 뛰어놀 수 있습니다. 유아 놀이 공간과 유아의자가 있습니다.</p></div>
       <div class="card"><h3>부모님을 모시고</h3><p>한우안심스테이크, 라이스, 샐러드처럼 파스타 말고도 고를 메뉴가 많습니다. 휠체어로 출입구, 화장실, 좌석을 이용할 수 있습니다.</p></div>
@@ -472,6 +525,25 @@ footer .links a{margin-right:14px}
         <tr><th>약 40분</th><td>허브아일랜드</td></tr>
       </table>
     </div>
+  </div>
+</section>
+
+<section id="reviews" class="alt">
+  <div class="wrap">
+    <p class="eyebrow">REVIEWS</p>
+    <h2>다녀가신 분들의 후기</h2>
+    <p class="lead">네이버 영수증 리뷰 가운데 일부를 옮겼습니다. 작성자 이름은 가렸습니다.</p>
+<!-- REVIEWS:START -->
+    <div class="reviews">
+      <div class="review"><p>아기 임신했을때 남편이랑 데이트하러 왔다가 분위기에 반해서 이번엔 7개월 아기랑 또왔어요! 아기의자랑 수유실도 있고 이유식도 요청드리면 친절하게 데워주셔서 넘 편했습니다.…</p><small>햇살** · 네이버 영수증 리뷰 · 2026. 11. 27(금)</small></div>
+      <div class="review"><p>고모리 분위기 좋은 파스타집이에요. 대형트리 예쁘고요 🎄촉촉하면서도 칼칼한 맛이 일품이었던 미나리오일파스타❤ 토마토 파스타는 엄마가 무척 맛있게 드셨어요 ㅎㅎ 🥰 직원분들이 굉장히 친절하시고 핸썸하시네요! 연말 분위기 제대로 느끼고 왔어요 👍 더보기</p><small>솔직**** · 네이버 영수증 리뷰 · 2026. 11. 20(금)</small></div>
+      <div class="review"><p>아이들과 같이 식사하려고 주문한 소고기 라이스를 아이들이 볶음밥이라며 너무 잘 먹어서 든든했어요! 함께 시킨 아이스 바닐라라떼도 달달하고 진해서 맛있었고, 후식으로 먹은 골든 버터 카라멜 쿠키까지 버터 풍미가 가득해 만족스러웠어요. 아이 동반 식사와 티타임을 한 번에 즐기기 좋은 곳입니다~^^ 더보기</p><small>김반** · 네이버 영수증 리뷰 · 2026. 11. 12(목)</small></div>
+      <div class="review"><p>크리스마스 트리가 곳곳에 있어 크리스마스 분위기를 미리 느낄 수 있고 커피와 음료가 맛있어요~ 가족, 연인과 함께 해도 좋지만, 부모님 모시고 가면 앞에 저수지가 있어서 정말 좋아하십니다. 의정부, 양주쪽 가실일 있을때 한번 들려보시는 것도 좋아요~^^ 더보기</p><small>반달*** · 네이버 영수증 리뷰 · 2026. 11. 15(일)</small></div>
+      <div class="review"><p>바람쐬러 고모리호수에 갔다가 산책길따라 걷다보니 나온 고모리691카페. 정원이 넓고 사방이 호수뷰 이다보니 지금같은 날씨에 딱좋은 곳이에요. 카페는 주차장도 널널하니 참고하세요~ 더보기</p><small>go**** · 네이버 영수증 리뷰 · 2026. 10. 23(금)</small></div>
+      <div class="review"><p>엄마가 추천해서 와봤는데 이런데가 있었다니 커피도 빵도 맛있고 무엇보다 직원분들이 너무너무 친절하시네요 다음에 다시 방문할께요 더보기</p><small>덕소**** · 네이버 영수증 리뷰 · 2026. 11. 7(토)</small></div>
+    </div>
+    <p class="note">2026. 11. 27. 기준, 매주 새 후기로 바뀝니다.</p>
+<!-- REVIEWS:END -->
   </div>
 </section>
 
