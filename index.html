@@ -16,7 +16,10 @@
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="img/photo/hero-tree-night.webp" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet"></noscript>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -146,7 +149,7 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;h
 .foot-logo{width:72px;height:72px;margin-bottom:12px}
 nav a{margin-left:16px;text-decoration:none;color:var(--sub);font-size:14px}
 nav a:hover{color:var(--ink)}
-.hero{position:relative;height:78vh;min-height:460px;background:#222 url(img/photo/hero-tree-night.jpg) center/cover}
+.hero{position:relative;height:78vh;min-height:460px;background:#222 url(img/photo/hero-tree-night.webp) center/cover}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.62))}
 .hero .wrap{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:56px;color:#fff}
 .hero h1{font-family:"Noto Serif KR",serif;font-size:clamp(30px,5vw,50px);line-height:1.3;font-weight:700}
@@ -293,17 +296,17 @@ footer .links a{margin-right:14px}
     <h2>지금, 크리스마스 트리 정원</h2>
     <p class="lead">입구 아치부터 데크, 잔디 정원, 실내 천장까지 크리스마스 트리와 조명으로 꾸몄습니다. 해가 지면 저수지와 산을 배경으로 정원 전체에 불이 켜집니다.</p>
     <div class="xmas">
-      <img src="img/photo/xmas-deck-day.jpg" alt="고모리691 데크의 크리스마스 트리와 고모리 저수지" loading="lazy">
-      <img src="img/photo/xmas-night-building.jpg" alt="고모리691 건물 앞 트리 야경" loading="lazy">
-      <img src="img/photo/xmas-gomori-tree.jpg" alt="GOMORI 691 글자가 걸린 트리" loading="lazy">
-      <img src="img/photo/xmas-garden-lights.jpg" alt="조명이 켜진 고모리691 잔디 정원" loading="lazy">
-      <img src="img/photo/xmas-entrance.jpg" alt="고모리691 입구의 크리스마스 아치" loading="lazy">
+      <img src="img/photo/xmas-deck-day.webp" alt="고모리691 데크의 크리스마스 트리와 고모리 저수지" loading="lazy">
+      <img src="img/photo/xmas-night-building.webp" alt="고모리691 건물 앞 트리 야경" loading="lazy">
+      <img src="img/photo/xmas-gomori-tree.webp" alt="GOMORI 691 글자가 걸린 트리" loading="lazy">
+      <img src="img/photo/xmas-garden-lights.webp" alt="조명이 켜진 고모리691 잔디 정원" loading="lazy">
+      <img src="img/photo/xmas-entrance.webp" alt="고모리691 입구의 크리스마스 아치" loading="lazy">
     </div>
     <div class="photo-strip" style="margin-top:10px">
-      <figure><img src="img/photo/xmas-indoor-garland.jpg" alt="고모리691 실내 천장 장식" loading="lazy"></figure>
-      <figure><img src="img/photo/xmas-bear.jpg" alt="트리 옆 곰 인형 포토존" loading="lazy"></figure>
-      <figure><img src="img/garden-tree.jpg" alt="잔디 정원의 빨간 트리" loading="lazy"></figure>
-      <figure><img src="img/interior.jpg" alt="실내 계단 옆 트리" loading="lazy"></figure>
+      <figure><img src="img/photo/xmas-indoor-garland.webp" alt="고모리691 실내 천장 장식" loading="lazy"></figure>
+      <figure><img src="img/photo/xmas-bear.webp" alt="트리 옆 곰 인형 포토존" loading="lazy"></figure>
+      <figure><img src="img/garden-tree.webp" alt="잔디 정원의 빨간 트리" loading="lazy"></figure>
+      <figure><img src="img/interior.webp" alt="실내 계단 옆 트리" loading="lazy"></figure>
     </div>
   </div>
 </section>
@@ -314,10 +317,10 @@ footer .links a{margin-right:14px}
     <h2>고모리691의 4계절</h2>
     <p class="lead">저수지와 잔디 정원이 계절마다 다른 얼굴을 보여 줍니다.</p>
     <div class="seasons">
-      <div class="season"><img src="img/photo/season-spring.jpg" alt="고모리691 봄 장미 정원" loading="lazy"><div><h3>봄</h3><p>정원 울타리를 따라 장미가 피고, 저수지 너머 산이 초록으로 물듭니다.</p></div></div>
-      <div class="season"><img src="img/photo/season-summer.jpg" alt="고모리691 여름 잔디 정원과 파라솔" loading="lazy"><div><h3>여름</h3><p>잔디 정원에 파라솔이 펼쳐지고, 그늘 아래 야외 테이블에서 쉬어 갈 수 있습니다.</p></div></div>
-      <div class="season"><img src="img/photo/season-autumn.jpg" alt="고모리691 가을 정원과 저수지" loading="lazy"><div><h3>가을</h3><p>선선한 바람이 부는 날에는 야외 테이블과 잔디 정원에서 시간을 보내기 좋습니다. 광릉수목원과도 가깝습니다.</p></div></div>
-      <div class="season"><img src="img/photo/season-winter.jpg" alt="고모리691 겨울 눈 덮인 정원" loading="lazy"><div><h3>겨울</h3><p>눈 덮인 정원과 크리스마스 트리 조명이 함께합니다. 따뜻한 실내 창가에서 설경을 보실 수 있습니다.</p></div></div>
+      <div class="season"><img src="img/photo/season-spring.webp" alt="고모리691 봄 장미 정원" loading="lazy"><div><h3>봄</h3><p>정원 울타리를 따라 장미가 피고, 저수지 너머 산이 초록으로 물듭니다.</p></div></div>
+      <div class="season"><img src="img/photo/season-summer.webp" alt="고모리691 여름 잔디 정원과 파라솔" loading="lazy"><div><h3>여름</h3><p>잔디 정원에 파라솔이 펼쳐지고, 그늘 아래 야외 테이블에서 쉬어 갈 수 있습니다.</p></div></div>
+      <div class="season"><img src="img/photo/season-autumn.webp" alt="고모리691 가을 정원과 저수지" loading="lazy"><div><h3>가을</h3><p>선선한 바람이 부는 날에는 야외 테이블과 잔디 정원에서 시간을 보내기 좋습니다. 광릉수목원과도 가깝습니다.</p></div></div>
+      <div class="season"><img src="img/photo/season-winter.webp" alt="고모리691 겨울 눈 덮인 정원" loading="lazy"><div><h3>겨울</h3><p>눈 덮인 정원과 크리스마스 트리 조명이 함께합니다. 따뜻한 실내 창가에서 설경을 보실 수 있습니다.</p></div></div>
     </div>
   </div>
 </section>
@@ -335,7 +338,7 @@ footer .links a{margin-right:14px}
           <li><b>블루리본서베이</b>12년 연속 선정</li>
         </ul>
       </div>
-      <img src="img/entrance.jpg" alt="고모리691 매장 입구" loading="lazy">
+      <img src="img/entrance.webp" alt="고모리691 매장 입구" loading="lazy">
     </div>
   </div>
 </section>
@@ -346,65 +349,65 @@ footer .links a{margin-right:14px}
     <h2>메뉴</h2>
     <p class="lead">대표 메뉴는 누룽지파스타입니다. 소스부터 모든 메뉴를 정성으로 준비합니다.</p>
     <div class="photo-strip">
-      <figure><img src="img/menu/nurungji-pasta.jpg" alt="고모리691 누룽지파스타" loading="lazy"><figcaption>누룽지파스타</figcaption></figure>
-      <figure><img src="img/menu/special-brunch.jpg" alt="고모리691 스페셜 브런치" loading="lazy"><figcaption>스페셜 브런치</figcaption></figure>
-      <figure><img src="img/menu/hanwoo-tenderloin.jpg" alt="고모리691 한우안심스테이크" loading="lazy"><figcaption>한우안심스테이크</figcaption></figure>
-      <figure><img src="img/menu/arugula-pizza.jpg" alt="고모리691 루꼴라 가든 피자" loading="lazy"><figcaption>루꼴라 가든 피자</figcaption></figure>
+      <figure><img src="img/menu/nurungji-pasta.webp" alt="고모리691 누룽지파스타" loading="lazy"><figcaption>누룽지파스타</figcaption></figure>
+      <figure><img src="img/menu/special-brunch.webp" alt="고모리691 스페셜 브런치" loading="lazy"><figcaption>스페셜 브런치</figcaption></figure>
+      <figure><img src="img/menu/hanwoo-tenderloin.webp" alt="고모리691 한우안심스테이크" loading="lazy"><figcaption>한우안심스테이크</figcaption></figure>
+      <figure><img src="img/menu/arugula-pizza.webp" alt="고모리691 루꼴라 가든 피자" loading="lazy"><figcaption>루꼴라 가든 피자</figcaption></figure>
     </div>
     <div class="photo-strip">
-      <figure><img src="img/photo/cafe-latte-logo.jpg" alt="고모리691 로고 라떼아트" loading="lazy"><figcaption>커피</figcaption></figure>
-      <figure><img src="img/photo/cafe-bakery.jpg" alt="고모리691 매일 굽는 빵" loading="lazy"><figcaption>매일 굽는 베이커리</figcaption></figure>
+      <figure><img src="img/photo/cafe-latte-logo.webp" alt="고모리691 로고 라떼아트" loading="lazy"><figcaption>커피</figcaption></figure>
+      <figure><img src="img/photo/cafe-bakery.webp" alt="고모리691 매일 굽는 빵" loading="lazy"><figcaption>매일 굽는 베이커리</figcaption></figure>
     </div>
 
     <div class="menu-cat">
       <h3>파스타</h3>
       <div class="menu">
-        <div class="item"><img class="thumb" src="img/menu/nurungji-pasta.jpg" alt="고모리691 누룽지파스타" loading="lazy"><div class="body"><h4>누룽지파스타<span class="tag">대표</span></h4><p>면을 다 먹은 뒤 소스가 밴 누룽지까지</p></div><div class="price">25,000원</div></div>
-        <div class="item"><img class="thumb" src="img/menu/minari-oil-pasta.jpg" alt="고모리691 미나리오일파스타" loading="lazy"><div class="body"><h4>미나리오일파스타<span class="tag">대표</span></h4><p>미나리, 마늘, 버섯, 새우. 살짝 매콤하고 담백함</p></div><div class="price">22,500원</div></div>
-        <div class="item"><img class="thumb" src="img/menu/woosamgyeop-gochujang-pasta.jpg" alt="고모리691 우삼겹고추장파스타" loading="lazy"><div class="body"><h4>우삼겹고추장파스타</h4><p>고추장 소스와 우삼겹, 건깻잎 향</p></div><div class="price">23,500원</div></div>
-        <div class="item"><img class="thumb" src="img/menu/cream-seafood-pasta.jpg" alt="고모리691 크림해산물파스타" loading="lazy"><div class="body"><h4>크림해산물파스타</h4><p>해산물을 넣은 매콤한 크림 파스타</p></div><div class="price">22,000원</div></div>
-        <div class="item"><img class="thumb" src="img/menu/tomato-seafood-pasta.jpg" alt="고모리691 토마토해산물파스타" loading="lazy"><div class="body"><h4>토마토해산물파스타</h4><p>해산물을 넣은 매콤한 토마토 파스타</p></div><div class="price">22,000원</div></div>
-        <div class="item"><img class="thumb" src="img/menu/carbonara.jpg" alt="고모리691 수란까르보나라" loading="lazy"><div class="body"><h4>수란까르보나라</h4><p>양송이, 베이컨, 수란을 올린 크림 파스타</p></div><div class="price">21,000원</div></div>
-        <div class="item"><img class="thumb" src="img/menu/angelhair-pomodoro.jpg" alt="고모리691 엔젤헤어포모도로" loading="lazy"><div class="body"><h4>엔젤헤어포모도로</h4><p>토마토, 브로콜리, 피망, 버섯, 블랙 올리브, 모짜렐라</p></div><div class="price">21,000원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/nurungji-pasta.webp" alt="고모리691 누룽지파스타" loading="lazy"><div class="body"><h4>누룽지파스타<span class="tag">대표</span></h4><p>면을 다 먹은 뒤 소스가 밴 누룽지까지</p></div><div class="price">25,000원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/minari-oil-pasta.webp" alt="고모리691 미나리오일파스타" loading="lazy"><div class="body"><h4>미나리오일파스타<span class="tag">대표</span></h4><p>미나리, 마늘, 버섯, 새우. 살짝 매콤하고 담백함</p></div><div class="price">22,500원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/woosamgyeop-gochujang-pasta.webp" alt="고모리691 우삼겹고추장파스타" loading="lazy"><div class="body"><h4>우삼겹고추장파스타</h4><p>고추장 소스와 우삼겹, 건깻잎 향</p></div><div class="price">23,500원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/cream-seafood-pasta.webp" alt="고모리691 크림해산물파스타" loading="lazy"><div class="body"><h4>크림해산물파스타</h4><p>해산물을 넣은 매콤한 크림 파스타</p></div><div class="price">22,000원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/tomato-seafood-pasta.webp" alt="고모리691 토마토해산물파스타" loading="lazy"><div class="body"><h4>토마토해산물파스타</h4><p>해산물을 넣은 매콤한 토마토 파스타</p></div><div class="price">22,000원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/carbonara.webp" alt="고모리691 수란까르보나라" loading="lazy"><div class="body"><h4>수란까르보나라</h4><p>양송이, 베이컨, 수란을 올린 크림 파스타</p></div><div class="price">21,000원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/angelhair-pomodoro.webp" alt="고모리691 엔젤헤어포모도로" loading="lazy"><div class="body"><h4>엔젤헤어포모도로</h4><p>토마토, 브로콜리, 피망, 버섯, 블랙 올리브, 모짜렐라</p></div><div class="price">21,000원</div></div>
       </div>
     </div>
 
     <div class="menu-cat">
       <h3>피자</h3>
       <div class="menu">
-        <div class="item"><img class="thumb" src="img/menu/pocheon-galbi-pizza.jpg" alt="고모리691 포천 이동갈비 피자" loading="lazy"><div class="body"><h4>포천 이동갈비 피자</h4><p>포천 이동갈비 양념을 입힌 소고기를 올린 피자</p></div><div class="price">34,000원</div></div>
-        <div class="item"><img class="thumb" src="img/menu/boiling-shrimp-pizza.jpg" alt="고모리691 보일링 쉬림프 피자" loading="lazy"><div class="body"><h4>보일링 쉬림프 피자<span class="tag">대표</span></h4><p>매콤달콤한 보일링 새우</p></div><div class="price">31,000원</div></div>
-        <div class="item"><img class="thumb" src="img/menu/arugula-pizza.jpg" alt="고모리691 루꼴라 가든 피자" loading="lazy"><div class="body"><h4>루꼴라 가든 피자</h4><p>루꼴라를 정원처럼 듬뿍 올린 피자</p></div><div class="price">28,000원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/pocheon-galbi-pizza.webp" alt="고모리691 포천 이동갈비 피자" loading="lazy"><div class="body"><h4>포천 이동갈비 피자</h4><p>포천 이동갈비 양념을 입힌 소고기를 올린 피자</p></div><div class="price">34,000원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/boiling-shrimp-pizza.webp" alt="고모리691 보일링 쉬림프 피자" loading="lazy"><div class="body"><h4>보일링 쉬림프 피자<span class="tag">대표</span></h4><p>매콤달콤한 보일링 새우</p></div><div class="price">31,000원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/arugula-pizza.webp" alt="고모리691 루꼴라 가든 피자" loading="lazy"><div class="body"><h4>루꼴라 가든 피자</h4><p>루꼴라를 정원처럼 듬뿍 올린 피자</p></div><div class="price">28,000원</div></div>
       </div>
     </div>
 
     <div class="menu-cat">
       <h3>스테이크</h3>
       <div class="menu">
-        <div class="item"><img class="thumb" src="img/menu/hanwoo-tenderloin.jpg" alt="고모리691 한우안심스테이크" loading="lazy"><div class="body"><h4>한우안심스테이크<span class="tag">대표</span></h4><p>한우 안심 스테이크</p></div><div class="price">69,500원</div></div>
-        <div class="item"><img class="thumb" src="img/menu/striploin-steak.jpg" alt="고모리691 채끝 스테이크" loading="lazy"><div class="body"><h4>채끝 스테이크</h4><p>블랙앵거스 탑초이스 등급 채끝</p></div><div class="price">58,000원</div></div>
-        <div class="item"><img class="thumb" src="img/menu/donmahawk-steak.jpg" alt="고모리691 돈마호크스테이크" loading="lazy"><div class="body"><h4>돈마호크스테이크<span class="tag">대표</span></h4><p>한돈 등심과 갈비를 도끼 모양으로 자른 스테이크</p></div><div class="price">36,000원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/hanwoo-tenderloin.webp" alt="고모리691 한우안심스테이크" loading="lazy"><div class="body"><h4>한우안심스테이크<span class="tag">대표</span></h4><p>한우 안심 스테이크</p></div><div class="price">69,500원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/striploin-steak.webp" alt="고모리691 채끝 스테이크" loading="lazy"><div class="body"><h4>채끝 스테이크</h4><p>블랙앵거스 탑초이스 등급 채끝</p></div><div class="price">58,000원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/donmahawk-steak.webp" alt="고모리691 돈마호크스테이크" loading="lazy"><div class="body"><h4>돈마호크스테이크<span class="tag">대표</span></h4><p>한돈 등심과 갈비를 도끼 모양으로 자른 스테이크</p></div><div class="price">36,000원</div></div>
       </div>
     </div>
 
     <div class="menu-cat">
       <h3>브런치 · 샐러드 · 라이스</h3>
       <div class="menu">
-        <div class="item"><img class="thumb" src="img/menu/special-brunch.jpg" alt="고모리691 스페셜 브런치" loading="lazy"><div class="body"><h4>스페셜 브런치<span class="tag">대표</span></h4><p>가볍지 않게, 넉넉하게 담은 브런치 플레이트</p></div><div class="price">26,000원</div></div>
-        <div class="item"><img class="thumb" src="img/menu/avocado-chicken-sandwich.jpg" alt="고모리691 아보카도치킨오픈샌드위치" loading="lazy"><div class="body"><h4>아보카도치킨오픈샌드위치<span class="tag">대표</span></h4><p>호밀빵, 아보카도, 닭가슴살, 웨지감자</p></div><div class="price">23,500원</div></div>
-        <div class="item"><img class="thumb" src="img/menu/french-toast.jpg" alt="고모리691 프렌치토스트" loading="lazy"><div class="body"><h4>프렌치토스트</h4><p>프렌치토스트 플레이트</p></div><div class="price">18,000원</div></div>
-        <div class="item"><img class="thumb" src="img/menu/chicken-tender.jpg" alt="고모리691 치킨텐더&웨지감자&콘립" loading="lazy"><div class="body"><h4>치킨텐더&amp;웨지감자&amp;콘립</h4><p>든든한 브런치 플레이트</p></div><div class="price">16,000원</div></div>
-        <div class="item"><img class="thumb" src="img/menu/ricotta-salad.jpg" alt="고모리691 리코타샐러드" loading="lazy"><div class="body"><h4>리코타샐러드</h4><p>직접 만든 리코타 치즈, 크랜베리, 특수 채소</p></div><div class="price">18,000원</div></div>
-        <div class="item"><img class="thumb" src="img/menu/chicken-salad.jpg" alt="고모리691 닭가슴살샐러드" loading="lazy"><div class="body"><h4>닭가슴살샐러드</h4><p>닭가슴살과 특수 채소</p></div><div class="price">18,000원</div></div>
-        <div class="item"><img class="thumb" src="img/menu/beef-rice.jpg" alt="고모리691 소고기라이스" loading="lazy"><div class="body"><h4>소고기라이스</h4><p>소불고기와 양송이, 수란을 비벼 먹는 라이스</p></div><div class="price">19,000원</div></div>
-        <div class="item"><img class="thumb" src="img/menu/seafood-rice.jpg" alt="고모리691 해물라이스" loading="lazy"><div class="body"><h4>해물라이스</h4><p>해산물을 볶은 매콤한 라이스</p></div><div class="price">19,000원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/special-brunch.webp" alt="고모리691 스페셜 브런치" loading="lazy"><div class="body"><h4>스페셜 브런치<span class="tag">대표</span></h4><p>가볍지 않게, 넉넉하게 담은 브런치 플레이트</p></div><div class="price">26,000원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/avocado-chicken-sandwich.webp" alt="고모리691 아보카도치킨오픈샌드위치" loading="lazy"><div class="body"><h4>아보카도치킨오픈샌드위치<span class="tag">대표</span></h4><p>호밀빵, 아보카도, 닭가슴살, 웨지감자</p></div><div class="price">23,500원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/french-toast.webp" alt="고모리691 프렌치토스트" loading="lazy"><div class="body"><h4>프렌치토스트</h4><p>프렌치토스트 플레이트</p></div><div class="price">18,000원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/chicken-tender.webp" alt="고모리691 치킨텐더&웨지감자&콘립" loading="lazy"><div class="body"><h4>치킨텐더&amp;웨지감자&amp;콘립</h4><p>든든한 브런치 플레이트</p></div><div class="price">16,000원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/ricotta-salad.webp" alt="고모리691 리코타샐러드" loading="lazy"><div class="body"><h4>리코타샐러드</h4><p>직접 만든 리코타 치즈, 크랜베리, 특수 채소</p></div><div class="price">18,000원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/chicken-salad.webp" alt="고모리691 닭가슴살샐러드" loading="lazy"><div class="body"><h4>닭가슴살샐러드</h4><p>닭가슴살과 특수 채소</p></div><div class="price">18,000원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/beef-rice.webp" alt="고모리691 소고기라이스" loading="lazy"><div class="body"><h4>소고기라이스</h4><p>소불고기와 양송이, 수란을 비벼 먹는 라이스</p></div><div class="price">19,000원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/seafood-rice.webp" alt="고모리691 해물라이스" loading="lazy"><div class="body"><h4>해물라이스</h4><p>해산물을 볶은 매콤한 라이스</p></div><div class="price">19,000원</div></div>
       </div>
     </div>
 
     <div class="menu-cat">
       <h3>디저트 · 베이커리 · 음료</h3>
       <div class="menu">
-        <div class="item"><img class="thumb" src="img/menu/liege-waffle.jpg" alt="고모리691 벨기에리에주와플" loading="lazy"><div class="body"><h4>벨기에리에주와플</h4><p>와플, 아이스크림, 베리 콤포트</p></div><div class="price">16,000원</div></div>
+        <div class="item"><img class="thumb" src="img/menu/liege-waffle.webp" alt="고모리691 벨기에리에주와플" loading="lazy"><div class="body"><h4>벨기에리에주와플</h4><p>와플, 아이스크림, 베리 콤포트</p></div><div class="price">16,000원</div></div>
         <div class="item"><div><h4>베이커리</h4><p>매일 매장에서 굽습니다. 오후 6시 이후 할인</p></div><div class="price">매장 확인</div></div>
         <div class="item"><div><h4>양송이 스프</h4><p>스테이크 세트에 곁들이기 좋은 스프</p></div><div class="price">7,000원</div></div>
         <div class="item"><div><h4>케이크</h4><p>매장 테이블 오더에서 확인</p></div><div class="price">매장 확인</div></div>
@@ -471,15 +474,15 @@ footer .links a{margin-right:14px}
         </ul>
         <a class="btn green" href="tour/">360도로 매장 둘러보기</a>
       </div>
-      <img src="img/photo/space-hall.jpg" alt="고모리691 1층 실내 홀" loading="lazy">
+      <img src="img/photo/space-hall.webp" alt="고모리691 1층 실내 홀" loading="lazy">
     </div>
     <div class="gallery">
-      <img src="img/photo/space-hall-above.jpg" alt="2층에서 내려다본 고모리691 홀" loading="lazy">
-      <img src="img/photo/space-chandelier.jpg" alt="고모리691 샹들리에와 높은 층고" loading="lazy">
-      <img src="img/photo/space-sofa.jpg" alt="고모리691 소파 좌석" loading="lazy">
-      <img src="img/photo/space-terrace.jpg" alt="고모리691 테라스 좌석" loading="lazy">
-      <img src="img/photo/space-deck.jpg" alt="차양 아래 고모리691 데크 좌석" loading="lazy">
-      <img src="img/entrance.jpg" alt="고모리691 매장 입구" loading="lazy">
+      <img src="img/photo/space-hall-above.webp" alt="2층에서 내려다본 고모리691 홀" loading="lazy">
+      <img src="img/photo/space-chandelier.webp" alt="고모리691 샹들리에와 높은 층고" loading="lazy">
+      <img src="img/photo/space-sofa.webp" alt="고모리691 소파 좌석" loading="lazy">
+      <img src="img/photo/space-terrace.webp" alt="고모리691 테라스 좌석" loading="lazy">
+      <img src="img/photo/space-deck.webp" alt="차양 아래 고모리691 데크 좌석" loading="lazy">
+      <img src="img/entrance.webp" alt="고모리691 매장 입구" loading="lazy">
     </div>
   </div>
 </section>
@@ -515,7 +518,7 @@ footer .links a{margin-right:14px}
           <li>주차: 무료 약 90대. 주말·공휴일에는 주차 요원이 안내합니다</li>
         </ul>
       </div>
-      <img src="img/garden-tree.jpg" alt="고모리691 잔디 정원" loading="lazy">
+      <img src="img/garden-tree.webp" alt="고모리691 잔디 정원" loading="lazy">
     </div>
     <div class="menu-cat">
       <h3>함께 들르기 좋은 곳 (차로 걸리는 시간)</h3>
