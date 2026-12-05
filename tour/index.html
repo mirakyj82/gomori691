@@ -29,6 +29,11 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:5;background:rgba(15,20,17,.8
 .strip button.on{border-color:#fff}
 .arrow{position:fixed;top:45%;z-index:5;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.45);color:#fff;font-size:22px;cursor:pointer}
 #prev{left:10px}#next{right:10px}
+.go{width:64px;height:64px;cursor:pointer}
+.go .chev{display:block;width:56px;height:56px;margin:4px;border-radius:50%;background:rgba(255,255,255,.88);box-shadow:0 2px 10px rgba(0,0,0,.45);position:relative}
+.go .chev::after{content:'';position:absolute;left:18px;top:21px;width:16px;height:16px;border-left:5px solid #2f5d46;border-top:5px solid #2f5d46;transform:rotate(45deg)}
+.go:hover .chev{background:#fff}
+.go .lbl{position:absolute;top:66px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:13px;padding:2px 8px;border-radius:10px;background:rgba(0,0,0,.6);color:#fff}
 </style>
 </head>
 <body>
@@ -41,15 +46,24 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:5;background:rgba(15,20,17,.8
 <script>
 // 사진 번호(img/NN.jpg), 장소 이름, 묶음, 처음 보는 방향(도, 없으면 0). 이름을 바꾸려면 여기만 고친다.
 const SCENES = [
-  ['16','매장 입구','실내',-100],['18','입구 로비','실내'],['19','카운터','실내'],['20','카운터 옆 좌석','실내'],
-  ['24','홀','실내'],['21','루프탑 가는 계단','실내'],['22','루프탑 테라스 창가','실내'],['23','루프탑 테라스','실내',-75],
-  ['17','건물 옆 길','정원'],['09','트리 데크','정원'],['10','데크 전망','정원'],['08','데크 길','정원'],
-  ['06','정원 입구 데크','정원'],['11','피크닉 정원','정원'],['12','정원 테이블','정원'],['13','정원 돌길','정원'],
-  ['14','트리 정원','정원'],['15','정원 산책로','정원'],
-  ['01','주차장 1','주차장'],['02','주차장 2','주차장'],['03','주차장 3','주차장'],['04','주차장 4','주차장'],['05','주차장 5','주차장']
+  ['16','매장 입구','매장',-100],['17','건물 옆 길','매장'],['18','입구 로비','매장'],['19','카운터','매장'],['20','카운터 옆 좌석','매장'],
+  ['21','루프탑 가는 계단','매장'],['22','루프탑 테라스 창가','매장'],['23','루프탑 테라스','매장',-75],['24','홀','매장'],
+  ['08','데크 길','정원'],['09','트리 데크','정원'],['10','데크 전망','정원'],['11','피크닉 정원','정원'],['12','정원 테이블','정원'],
+  ['13','정원 돌길','정원'],['14','트리 정원','정원'],['15','정원 산책로','정원'],
+  ['01','주차장 1','주차장'],['02','주차장 2','주차장'],['03','주차장 3','주차장'],['04','주차장 4','주차장'],['05','주차장 5','주차장'],['06','정원 입구 데크','주차장']
 ];
+// 로드뷰 화살표: 사진마다 [갈 곳, 화살표 방향, 높이, 도착해서 볼 방향]. tools/inpaint/links360.py로 계산하고 눈으로 확인한 것만 넣었다(2026-12-05)
+const ARROWS = {"01":[["02",29,-28,41]],"02":[["01",-139,-28,-151],["03",115,-28,16]],"03":[["04",-63,-28,-138],["02",-164,-28,-65]],"04":[["03",42,-28,117],["05",155,-28,44]],"05":[["04",-136,-28,-25],["06",-166,-28,-80]],"06":[["05",100,-28,14]],"08":[["09",-93,-28,123],["10",-115,-42,-179]],"09":[["10",-121,-28,-98],["08",-57,-28,87]],"10":[["09",82,-28,59],["08",1,-28,65],["13",23,-42,-149]],"11":[["12",-96,-28,-15],["13",-32,-28,102]],"12":[["13",96,-28,150],["11",165,-28,84],["10",-9,-28,-162]],"13":[["12",-30,-28,-84],["11",-78,-28,148],["15",149,-28,91],["10",31,-28,-157]],"14":[["15",-113,-28,98],["12",66,-28,-78]],"15":[["14",-82,-28,67]],"18":[["19",-97,-28,65],["17",-41,-28,44]],"19":[["20",58,-28,-33],["18",-115,-28,83]],"20":[["19",147,-28,-122],["21",83,-28,-147],["23",-31,-28,-143]],"21":[["20",33,-28,-97]],"22":[["23",-100,-28,-145]],"23":[["22",35,-28,80],["24",24,-42,-119]],"16":[["17",-163,-28,-146]],"17":[["16",34,-28,17],["18",-136,-28,139]],"24":[["23",61,-28,-156]]};
 const scenes = {};
-SCENES.forEach(([n, name, , yaw]) => scenes['s' + n] = {title: name, panorama: 'img/' + n + '.jpg', hfov: 100, yaw: yaw || 0});
+const NAME = Object.fromEntries(SCENES.map(s => [s[0], s[1]]));
+function arrowDiv(div, to) {
+  div.innerHTML = `<span class="chev"></span><span class="lbl">${NAME[to]}</span>`;
+}
+SCENES.forEach(([n, name, , yaw]) => scenes['s' + n] = {
+  title: name, panorama: 'img/' + n + '.jpg', hfov: 100, yaw: yaw || 0,
+  hotSpots: (ARROWS[n] || []).map(([to, y, p, t]) => ({type: 'scene', sceneId: 's' + to, yaw: y, pitch: p, targetYaw: t, targetPitch: 0,
+    cssClass: 'go', createTooltipFunc: arrowDiv, createTooltipArgs: to}))
+});
 const viewer = pannellum.viewer('pano', {default: {firstScene: 's' + SCENES[0][0], autoLoad: true, sceneFadeDuration: 600, autoRotate: -2, showControls: false}, scenes});
 const tabs = document.getElementById('tabs'), strip = document.getElementById('strip');
 [...new Set(SCENES.map(s => s[2]))].forEach(g => {
@@ -72,6 +86,7 @@ function mark(i) {
 function go(i) { i = (i + SCENES.length) % SCENES.length; viewer.loadScene('s' + SCENES[i][0]); mark(i); }
 document.getElementById('prev').onclick = () => go(cur - 1);
 document.getElementById('next').onclick = () => go(cur + 1);
+viewer.on('scenechange', id => mark(SCENES.findIndex(s => 's' + s[0] === id)));
 mark(0);
 </script>
 </body>
