@@ -2,9 +2,9 @@
 
 const scope = new URL(self.registration.scope);
 const prefix = "gomori691-staff-app:" + scope.pathname + ":";
-const cacheName = prefix + "2";
+const cacheName = prefix + "3";
 const files = [
-  "./", "./style.css", "./install.js", "./manifest.webmanifest",
+  "./", "./style.css?v=2", "./install.js?v=2", "./manifest.webmanifest",
   "./icons/icon-192.png", "./icons/icon-512.png",
   "./icons/maskable-512.png", "./icons/apple-touch-icon.png"
 ];
