@@ -23,9 +23,26 @@ if (isInstalled || startRequested) {
     }
   });
   // 앱 주소로 이동하지 않고 이 페이지 안에 띄운다. 안드로이드는 script.google.com 주소를 드라이브 앱이 가로채서 「현재 파일을 열 수 없습니다」가 뜬다 (2026-12-06)
+  // 로그인 정보(쿠키) 없이 띄운다. 휴대폰 크롬에 구글 계정 정보가 같이 가면 「현재 파일을 열 수 없습니다」가 뜬다 (2026-12-06)
+  // 그래서 앱 쪽 저장소가 매번 비워지므로 등록 정보는 이 페이지가 기억했다가 주소(?u=&t=)로 넘긴다
+  const KEY = "gomori691_staff_reg";
+  const src = new URL(openApp.href);
+  try {
+    const reg = JSON.parse(localStorage.getItem(KEY) || "null");
+    if (reg && reg.u && reg.t) { src.searchParams.set("u", reg.u); src.searchParams.set("t", reg.t); }
+  } catch {}
+  window.addEventListener("message", (event) => {
+    if (!/\.googleusercontent\.com$|^https:\/\/script\.google\.com$/.test(event.origin)) return;
+    if (!event.data || !("gomori691" in event.data)) return;
+    try {
+      const reg = event.data.gomori691;
+      reg ? localStorage.setItem(KEY, JSON.stringify({ u: String(reg.u), t: String(reg.t) })) : localStorage.removeItem(KEY);
+    } catch {}
+  });
   const frame = document.createElement("iframe");
   frame.id = "app-frame";
-  frame.src = openApp.href;
+  frame.setAttribute("credentialless", "");
+  frame.src = src.toString();
   frame.title = "고모리691";
   frame.allow = "clipboard-write";
   document.body.appendChild(frame);
