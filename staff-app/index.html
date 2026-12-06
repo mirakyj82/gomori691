@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202722">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="고모리691">
+  <meta name="application-name" content="고모리691">
+  <title>고모리691 앱 설치</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./install.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <header class="hero">
+      <img src="./icons/apple-touch-icon.png" width="88" height="88" alt="">
+      <p class="kicker">직원용 앱</p>
+      <h1>고모리691</h1>
+      <p class="subtitle" id="subtitle">홈 화면에 추가하고 매장 업무를 바로 열어보세요.</p>
+    </header>
+    <section id="instructions" aria-label="설치 방법">
+      <button id="install" class="primary" type="button" hidden>고모리691 설치</button>
+      <p id="status" class="status" role="status" hidden></p>
+      <div class="guides">
+        <section class="guide" id="android">
+          <h2>갤럭시</h2>
+          <p>Chrome에서 열고 오른쪽 위 메뉴에서 <strong>앱 설치</strong>를 누르세요. 메뉴가 다르게 보이면 <strong>홈 화면에 추가</strong>에서 설치하거나 바로가기를 추가하세요.</p>
+        </section>
+        <section class="guide" id="ios">
+          <h2>아이폰</h2>
+          <p>Safari에서 <strong>공유 → 홈 화면에 추가</strong>를 누르세요. <strong>웹 앱으로 열기</strong>가 보이면 켠 뒤 <strong>추가</strong>를 누르세요.</p>
+        </section>
+      </div>
+      <p class="hint">카카오톡에서 열었다면 Chrome이나 Safari로 다시 열어 주세요.</p>
+    </section>
+    <a class="open" id="open-app" href="https://script.google.com/macros/s/AKfycbwzgBpYIMZo9mFhNvZ32syfQZhIhUn_VQEMkRuPODX5NCu-n2SWrIzDTwTvMaisorUX/exec" rel="noreferrer">고모리691 앱 열기 <span aria-hidden="true">→</span></a>
+    <noscript><p class="hint">앱 열기를 누르면 기존 고모리691 앱으로 이동합니다.</p></noscript>
+  </main>
+</body>
+</html>
