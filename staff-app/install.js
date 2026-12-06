@@ -32,7 +32,8 @@ if (isInstalled || startRequested) {
     if (reg && reg.u && reg.t) { src.searchParams.set("u", reg.u); src.searchParams.set("t", reg.t); }
   } catch {}
   window.addEventListener("message", (event) => {
-    if (!/\.googleusercontent\.com$|^https:\/\/script\.google\.com$/.test(event.origin)) return;
+    // 앱스 스크립트 화면(n-…-script.googleusercontent.com)에서 온 것만 받는다 (2026-12-06 점검)
+    if (!/^https:\/\/n-[a-z0-9-]+-script\.googleusercontent\.com$/.test(event.origin)) return;
     if (!event.data || !("gomori691" in event.data)) return;
     try {
       const reg = event.data.gomori691;
