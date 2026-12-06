@@ -8,6 +8,11 @@ const mode = window.matchMedia("(display-mode: standalone)");
 const isInstalled = mode.matches || navigator.standalone === true;
 const startRequested = new URL(location.href).searchParams.get("open") === "1";
 
+openApp.addEventListener("click", (event) => {
+  event.preventDefault();
+  location.href = "./?open=1";
+});
+
 if (isInstalled || startRequested) {
   document.body.classList.add("launch");
   instructions.hidden = true;
@@ -17,10 +22,13 @@ if (isInstalled || startRequested) {
       document.getElementById("subtitle").textContent = "버튼을 눌러 고모리691 앱을 다시 열 수 있습니다.";
     }
   });
-  window.setTimeout(() => {
-    const target = new URL(openApp.href);
-    window.location.replace(target.toString());
-  }, 180);
+  // 앱 주소로 이동하지 않고 이 페이지 안에 띄운다. 안드로이드는 script.google.com 주소를 드라이브 앱이 가로채서 「현재 파일을 열 수 없습니다」가 뜬다 (2026-12-06)
+  const frame = document.createElement("iframe");
+  frame.id = "app-frame";
+  frame.src = openApp.href;
+  frame.title = "고모리691";
+  frame.allow = "clipboard-write";
+  document.body.appendChild(frame);
 } else {
   const device = navigator.userAgent;
   const isiOS = /iPhone|iPad|iPod/i.test(device) ||
