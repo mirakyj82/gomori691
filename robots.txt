@@ -19,4 +19,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://mirakyj82.github.io/gomori691/sitemap.xml
+Sitemap: https://gomori691.com/sitemap.xml
